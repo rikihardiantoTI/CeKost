@@ -65,6 +65,11 @@ html.dark {
   --color-muted: #94a3b8;
   --color-disabled: #64748b;
 
+  /* Latar aksen terang harus ikut gelap, kalau tidak kartu terpilih tetap putih
+     sementara teksnya sudah terang sehingga tidak terbaca. */
+  --color-primary-50: #172554;
+  --color-primary-100: #1e3a8a;
+
   --color-surface-container-low: #151d2e;
   --color-surface-container: #1b2436;
   --color-surface-container-high: #243049;
